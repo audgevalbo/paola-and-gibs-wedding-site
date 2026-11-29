@@ -1,0 +1,326 @@
+body {
+    --accent-green: #27250E;
+    --bg-color: #E0D8CC;
+    --text-color: #895B4B;
+    --secondary-color: #ad6851;
+}
+
+.im-fell-double-pica-regular {
+  font-family: "IM Fell Double Pica", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.im-fell-double-pica-regular-italic {
+  font-family: "IM Fell Double Pica", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+body {
+    background-color: var(--bg-color);
+    margin: unset;
+}
+
+body a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+body p {
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: var(--text-color);
+    text-align: center;
+    text-wrap: balance;
+}
+
+/* nav bar styles */
+nav {
+    background-color: var(--accent-green);
+    width: 100%;
+    padding: 12px 24px;
+}
+
+nav h4,
+nav p {
+    color: var(--bg-color);
+}
+
+nav h4 {
+    margin: 0px;
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: italic;
+  font-size: 28px;
+}
+
+nav p {
+    margin: 0px;
+     font-family: "IM Fell Double Pica", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+}
+
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: calc(100% - 48px);
+    position: sticky;
+    top: 0;
+    z-index: 6;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    justify-content: right;
+}
+
+/* hero section */
+.hero-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section .logo {
+    z-index: 3;
+    position: absolute;
+    top: 19%;
+    left: 5%;
+    width: 30%;
+}
+
+.hero-img {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero-img img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* rsvp section */
+.rsvp-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    padding: 100px 0px;
+}
+
+.rsvp-text {
+    max-width: 430px;
+}
+
+.palms {
+    align-items: center;
+    width: 100%;
+}
+
+.rvsp-button {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    border: none;
+    padding: 12px 24px;
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    border-radius: 20px
+}
+
+.rvsp-button:hover {
+    background-color: var(--secondary-color);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.rsvp-section p {
+    font-size: 24px;
+}
+
+.rsvp-section span.location,
+.big-text {
+    font-size: 60px;
+    font-style: italic;
+}
+
+/* detalles section */
+.detalles-section {
+    margin: 80px 80px;
+}
+
+.detalles-section h3 {
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 72px;
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.detalles-text {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 80px;
+    padding: 100px 0px;
+    text-align: center;
+}
+
+.detalles-text h4 {
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 42px;
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.detalles-subheading {
+    width: 33%;
+}
+
+.detalles-subheading img {
+    height: 250px;
+}
+
+.subhead-1 img {
+    width: 150px;
+}
+
+.subhead-2 img {
+    width: 280px;
+}
+
+.subhead-3 img {
+    width: 220px;
+}
+
+/* faq section styles */
+.faq-section {
+    margin: 80px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.faq-section h3 {
+    font-family: "IM Fell Double Pica", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 72px;
+    color: var(--text-color);
+    text-align: center;
+    margin-bottom: 24px;
+    margin-top: 0px;
+}
+
+.faq-text {
+    width: 500px;
+    justify-content: center;
+    align-items: start;
+    text-align: center;
+}
+
+.faq-question {
+    margin-bottom: 42px;
+}
+
+
+
+.faq-question p.question-text {
+
+    font-style: italic;
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+
+.faq-question p {
+    margin-top: 8px;
+}
+
+/* gift section styles */
+
+.gift-section {
+    width: calc(100% - 200px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    grid-template-columns: 1fr 1fr;
+    padding: 100px;
+}
+
+.gift-section img {
+    width: 100%;
+}
+
+.gift-section .big-text {
+    margin-bottom: 12px;
+}
+
+.gift-text {
+    width: 60%;
+    margin-bottom: 24px;
+}
+
+.gift-button {
+    padding-top: 18px
+}
+
+/* ender section styles */
+.ender-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 80px;
+    padding: 40px 40px;
+    background-image: url('images/png-img-5.jpg');
+    background-size: cover;
+    background-position: center;
+    width: calc(100% - 80px);
+    aspect-ratio: 16/9;
+}
+
+.ender-text {
+    font-size: 48px;
+    font-style: italic;
+    width: 100%;
+    width: 500px;
+    margin: 12px 0px 36px;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    padding: 20px 20px;
+    background-color: var(--accent-green);
+    width: calc(100% - 40px);
+}
+
+.footer-text {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
