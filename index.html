@@ -17,6 +17,11 @@
   <body>
     <nav class="nav-bar">
       <h4>Gilberto & Paola</h4>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <div class="nav-links">
         <p><a href="#wedding-day">Wedding Day</a></p>
         <p><a href="#rsvp">RSVP</a></p>
@@ -27,9 +32,14 @@
     </nav>
 
     <section class="hero-section" id="wedding-day">
-      <img src="images/png-logo.svg" alt="" class="logo" />
-      <div class="hero-img">
-        <img src="images/png-img-1.jpg" alt="Gilberto & Paola" />
+      <div class="desktop-hero">
+        <img src="images/png-logo.svg" alt="" class="logo" />
+        <div class="hero-img">
+          <img src="images/png-img-1.jpg" alt="Gilberto & Paola" />
+        </div>
+      </div>
+      <div class="mobile-hero">
+        <img src="images/png-mobile-hero.png" alt="" class="logo" />
       </div>
     </section>
 
@@ -164,8 +174,12 @@
     </section>
 
     <section class="ender-section">
+      <div class="mobile-ender-header">
+        <p class="mobile-ender-text itals">Gilberto & Paola</p>
+        <p class="mobile-ender-text">March 6, 2027</p>
+      </div>
       <div>
-        <p>Gilberto & Paola</p>
+        <p class="desktop-ender-text">Gilberto & Paola</p>
       </div>
       <div>
         <p class="ender-text">We can’t imagine our wedding day without you!</p>
@@ -178,7 +192,7 @@
         </p>
       </div>
       <div>
-        <p>March 6, 2027</p>
+        <p class="desktop-ender-text">March 6, 2027</p>
       </div>
     </section>
 

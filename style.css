@@ -17,6 +17,14 @@ body {
   font-style: italic;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 65px; 
+}
+
 body {
     background-color: var(--bg-color);
     margin: unset;
@@ -93,6 +101,10 @@ nav p {
 }
 
 /* hero section */
+.mobile-hero {
+    display: none;
+}
+
 .hero-section {
     width: 100%;
     display: flex;
@@ -100,7 +112,7 @@ nav p {
     align-items: center;
 }
 
-.hero-section .logo {
+.desktop-hero .logo {
     z-index: 3;
     position: absolute;
     top: 19%;
@@ -298,6 +310,10 @@ nav p {
 }
 
 /* ender section styles */
+.mobile-ender-header {
+    display: none;
+}
+
 .ender-section {
     display: flex;
     justify-content: space-between;
@@ -333,4 +349,215 @@ nav p {
     display: flex;
     justify-content: end;
     align-items: end;
+}
+
+/* mobile styles */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  padding: 8px;
+  color: inherit;
+  cursor: pointer;
+  position: absolute;
+  right: 6px;
+  top: 2px;
+    
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+  background: var(--bg-color);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 0;
+    background-color: var(--accent-green); /* match your normal nav color */
+  }
+
+  .nav-links.open {
+    display: flex;
+    height: 90vh;
+    justify-content: center;
+  }
+
+  .nav-links p a {
+    font-size: 42px;
+  }
+
+  /* keeps the dropdown matching the nav when it changes color on RSVP */
+  .nav-bar.nav-alt .nav-links {
+    background-color: #2f4a3a; /* same as your .nav-alt color */
+  }
+
+  /* hamburger turns into an X when open */
+  .nav-toggle.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .nav-toggle.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .nav-toggle.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .mobile-hero {
+    display: block;
+  }
+
+  .mobile-hero img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .desktop-hero {
+    display: none;
+  }
+
+  .rsvp-section,
+  .detalles-text,
+  .faq-section,
+  .gift-section,
+  .ender-section {
+    flex-direction: column;
+    gap: 0px;
+    padding: 0px;
+  }
+
+  .detalles-subheading {
+    width: 100%;
+    margin-top: 36px;
+  }
+
+  .faq-text {
+    width: 100%;
+    margin-top: 42px;
+  }
+
+  .gift-text {
+    width: 100%;
+  }
+  
+  .desktop-ender-text {
+    display: none;
+  }
+
+  .ender-section {
+    background-position: 54.8%;
+    width: 100%;
+    aspect-ratio: 9 / 18;
+    flex-direction: unset;
+  }
+
+  .ender-text {
+    width: 100%;
+    font-size: 36px;
+    padding-top: 12px;
+  }
+
+  .palms {
+    margin-bottom: -20px;
+  }
+
+  .rsvp-text {
+    max-width: 88%;
+  }
+
+  .rsvp-section div img {
+    max-width: 90%;
+    margin-left: 5%;
+  }
+
+  .detalles-section h3 {
+    font-size: 60px;
+  }
+
+  .detalles-text h4 {
+    font-size: 36px;
+    margin-top: 12px
+  }
+
+  .faq-section div img {
+    max-width: 90%;
+    margin-left: 5%;
+  }
+
+  .faq-section {
+    margin: 0px;
+    }
+
+    .gift-section {
+        width: 100%;
+        padding: 0px;
+        flex-direction: column-reverse;
+    }
+
+    .gift-section img {
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .big-text {
+        font-size: 42px;
+    }
+
+    nav h4 {
+        font-size: 18px;
+    }
+
+    .nav-bar {
+        max-width: calc(100% - 24px);
+        justify-content: center;
+    }
+
+    nav {
+        padding: 12px 12px;
+    }
+
+    .footer-section {
+        gap: 12px;
+        padding: 8px 12px;
+        width: calc(100% - 24px);
+    }
+
+    .footer-section p {
+        font-size: 12px;
+    }
+
+    .ender-section {
+        display: block
+    }
+
+    .mobile-ender-header {
+        display: block;
+        
+    }
+
+    .mobile-ender-header .itals {
+        font-style: italic;
+        font-size: 24px;
+        padding-top: 32px;
+        margin-bottom: -18px;
+    }
 }
