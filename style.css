@@ -22,7 +22,7 @@ body {
     margin: unset;
 }
 
-body a {
+body section a {
     text-decoration: none;
     color: var(--text-color);
 }
@@ -80,6 +80,16 @@ nav p {
     display: flex;
     gap: 24px;
     justify-content: right;
+}
+
+.nav-links p a {
+     color: var(--bg-color);
+     text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+    transition: all 0.2s ease-in-out;
 }
 
 /* hero section */
