@@ -22,7 +22,7 @@ html {
 }
 
 section {
-  scroll-margin-top: 65px; 
+  scroll-margin-top: 60px; 
 }
 
 body {
@@ -98,6 +98,10 @@ nav p {
 .nav-links a:hover {
     color: var(--secondary-color);
     transition: all 0.2s ease-in-out;
+}
+
+.nav-butterfly {
+    display: none;
 }
 
 /* hero section */
@@ -470,6 +474,13 @@ nav p {
     justify-content: center;
   }
 
+.nav-links.open .nav-butterfly {
+    display: block;
+    width: 60px;
+    height: auto;
+    margin-bottom: 8px;
+  }
+
   .nav-links p a {
     font-size: 42px;
   }
@@ -609,6 +620,7 @@ nav p {
         gap: 12px;
         padding: 8px 12px;
         width: calc(100% - 24px);
+        margin-top: -14px;
     }
 
     .footer-section p {
