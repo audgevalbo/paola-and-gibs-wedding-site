@@ -378,6 +378,31 @@ nav p {
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
+/* detalles images: subtle tilt on hover */
+.detalles-subheading img,
+.footer-section img {
+    transition: transform 0.4s ease;
+}
+
+@media (hover: hover) {
+    /* first and third tilt left */
+    .detalles-subheading:hover img,
+    .footer-section:hover img {
+        transform: rotate(-6deg);
+    }
+
+    /* the middle one tilts the other way */
+    .subhead-2:hover img {
+        transform: rotate(6deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .detalles-subheading img {
+        transition: none;
+    }
+}
+
 @media (max-width: 940px) {
    .ender-text {
     font-size: 28px;
