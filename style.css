@@ -536,6 +536,7 @@ nav p {
     width: 100%;
     aspect-ratio: 9 / 18;
     flex-direction: unset;
+    margin-bottom: 0px;
   }
 
   .ender-text {
