@@ -397,6 +397,19 @@ nav p {
     }
 }
 
+/* tap to tilt on touch screens */
+@media (hover: none) {
+    .detalles-subheading.tilted img,
+    .footer-section.tilted img {
+        transform: rotate(6deg);
+    }
+
+    /* the middle one tilts the other way */
+    .subhead-2.tilted img {
+        transform: rotate(-6deg);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .detalles-subheading img {
         transition: none;

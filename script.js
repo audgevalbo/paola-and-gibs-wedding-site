@@ -9,3 +9,12 @@ function setMenu(open) {
 
 toggle.addEventListener("click", () => setMenu(!links.classList.contains("open")));
 links.addEventListener("click", () => setMenu(false));
+
+document
+  .querySelectorAll(".detalles-subheading, .footer-section")
+  .forEach((block) => {
+    block.addEventListener("click", () => {
+  block.classList.add("tilted");
+  setTimeout(() => block.classList.remove("tilted"), 900);
+});
+  });
