@@ -374,6 +374,74 @@ nav p {
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
+@media (max-width: 940px) {
+   .ender-text {
+    font-size: 28px;
+    width: 300px;
+   }
+
+   .ender-section {
+    padding: 20px 40px;
+   }
+
+   .gift-section {
+        width: calc(100% - 100px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        grid-template-columns: 1fr 1fr;
+        padding: 50px;
+    }
+
+
+    .faq-section {
+        margin: 40px;
+        display: block;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .faq-text {
+        width: 80%;
+        margin: auto;
+        justify-content: center;
+        align-items: start;
+        text-align: center;
+    }
+
+    .faq-section div img {
+       width: 60%;
+        margin: 24PX 20%;
+    }
+
+    .big-text {
+        font-size: 48px;
+    }
+
+    .footer-section {
+        padding: 12px 20px;
+    }
+
+    .rsvp-section {
+        gap: 10px;
+    }
+
+    .detalles-text {
+        gap: 20px;
+        padding: 50px 0px;
+    }
+
+    .detalles-section {
+        margin: 40px 20px;
+    }
+
+    .rsvp-section div img {
+        max-width: 450px;
+    }
+}
+
 @media (max-width: 768px) {
     body {
         overflow-x: hidden;
@@ -451,7 +519,7 @@ nav p {
   }
 
   .faq-text {
-    width: 100%;
+    width: 92%;
     margin-top: 42px;
   }
 
@@ -472,8 +540,8 @@ nav p {
 
   .ender-text {
     width: 100%;
-    font-size: 36px;
-    padding-top: 12px;
+    font-size: 28px;
+    padding-top: 0px;
   }
 
   .palms {
@@ -520,10 +588,11 @@ nav p {
 
     .big-text {
         font-size: 42px;
+        line-height: 48px;
     }
 
     nav h4 {
-        font-size: 18px;
+        font-size: 20px;
     }
 
     .nav-bar {
@@ -559,5 +628,36 @@ nav p {
         font-size: 24px;
         padding-top: 32px;
         margin-bottom: -18px;
+    }
+
+    .detalles-section {
+    margin: 80px 20px;
+}
+
+
+.rsvp-section span.location {
+    font-size: 42px;
+    line-height: 70px;
+}
+
+.detalles-subheading img {
+    height: 215px;
+}
+    .faq-section h3 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 350px) {
+   .mobile-ender-header .itals {
+        font-style: italic;
+        font-size: 20px;
+        padding-top: 18px;
+        margin-bottom: -18px;
+    }
+
+    .ender-text {
+        font-size: 24px;
+        line-height: 28px;
     }
 }
